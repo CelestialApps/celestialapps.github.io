@@ -4,7 +4,7 @@
 
 This privacy policy applies to the mobile application **Interactive Animations** (Package Name: `com.celestialapps.interactiveanimations`), developed and published by **CelestialApps** ("we", "us", or "Service Provider").
 
----
+<hr>
 
 ## 1. Data Controller Information
 
@@ -15,52 +15,119 @@ CelestialApps acts as the Data Controller responsible for the processing of your
 * **Contact Email:** [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com)
 * **Official Website:** [https://celestialapps.github.io](https://celestialapps.github.io)
 
----
+<hr>
 
 ## 2. Information Collection and Storage
 
 ### A. Local Application Data (On-Device Storage)
 
-**Interactive Animations** stores all app preferences and user state locally on your device using Android `SharedPreferences` and WebView `localStorage`. This includes:
+**Interactive Animations** stores all application preferences and user state locally on your device using Android `SharedPreferences` and WebView `localStorage`. This includes:
 
-* Selected interface language (22 supported languages) and audio/zen preferences
-* Bookmarked simulations, unlocked chapters/eras, and virtual coin balance
-* Local purchase entitlement state (`no_ads`) synchronized with Google Play Billing
-* Optional custom device folder URI chosen via Android's system Storage Access Framework (SAF) when saving canvas snapshots
+* Selected interface language (22 supported languages), audio, and visual preferences (e.g., Zen Mode)
+* Bookmarked simulations, unlocked story chapters/eras, and virtual coin balance
+* Local purchase verification status (`no_ads` ad-free entitlement)
+* Optional custom folder URI selected via Android's Storage Access Framework (SAF) for saving canvas snapshots
 
-We do **not** require user registration, account creation, or login, and we do **not** transmit your local preferences, saved images, or usage history to our own servers. All 184 scientific simulations, interactive stories, and visualizations run completely offline on your device.
+We do **not** transmit, store, or maintain this data on our own remote servers. There is no user registration, account creation, or login required to use the application. All 184 scientific simulations, interactive stories, and visualizations function fully offline on your device.
 
-### B. Device Storage & Snapshots
+### B. Device Storage & Snapshots (Gallery / SAF / Share)
 
-When you explicitly tap the snapshot/camera button or choose a custom save folder, the app uses Android's system MediaStore API or Storage Access Framework (`ACTION_OPEN_DOCUMENT_TREE`) solely to save generated PNG images to your chosen gallery folder or share them via Android's share sheet (`FileProvider`). The app never scans or reads unrelated photos or files on your device.
+When you explicitly tap the snapshot/camera button or choose a custom destination folder, the application uses Android's system **MediaStore API** or **Storage Access Framework (`ACTION_OPEN_DOCUMENT_TREE`)** solely to save generated PNG snapshots to your chosen gallery folder, or **Android FileProvider** when you choose to share an image via the system share sheet. The application never scans, indexes, or uploads unrelated photos or files from your device.
 
 ### C. Automatically Collected Data & Third-Party SDKs
 
-To support free access via advertising, process optional in-app purchases, and request optional store ratings, the app integrates official Google SDKs:
+To provide free access supported by advertising, process optional digital purchases, and support optional store ratings, **Interactive Animations** integrates official third-party software development kits (SDKs) provided by Google (`Google Mobile Ads`, `User Messaging Platform`, `Google Play Billing`, and `Google Play In-App Review`). These services may automatically collect certain device and usage telemetry, including:
 
-* **Google Mobile Ads (AdMob) & User Messaging Platform (UMP):** May collect Advertising ID, IP address, coarse location, device characteristics, and ad interaction diagnostics in accordance with [Google's Privacy & Terms](https://policies.google.com/privacy) and regional consent rules (GDPR / EEA / UK via UMP).
-* **Google Play Billing Library:** Processes optional digital purchases (coin packs and Ad-Free entitlement). Payment credentials and billing information are handled exclusively by Google Play; CelestialApps only receives a purchase token/status from Google Play.
-* **Google Play In-App Review API:** Allows Google Play to optionally display an in-app rating prompt without transmitting personal data to CelestialApps.
+* Android Advertising ID (AAID / Google Advertising ID)
+* IP address (used to determine approximate coarse geographic location for regional ad delivery and consent compliance)
+* Device model, operating system version, and app interaction / ad diagnostics
+* Performance, diagnostic, and crash metrics
 
----
+<hr>
 
-## 3. Children's Privacy
+## 3. In-App Purchases & Financial Data (Google Play Billing)
 
-We do not knowingly collect personally identifiable information from children under the age of 13 (or applicable age of digital consent in your jurisdiction). If you believe a child has provided personal data through third-party ad services, please contact us so we can assist.
+**Interactive Animations** offers optional digital in-app purchases, including consumable virtual coin packs (`coin_1`–`coin_10`) and a one-time non-consumable purchase (`no_ads`) to permanently remove interstitial advertisements and unlock bonus hints:
 
----
+* **Payment Processing:** All financial transactions and payment processing are handled exclusively through **Google Play In-App Billing** (`com.android.billingclient`).
+* **No Financial Data Collection:** CelestialApps does **not** collect, view, process, or store sensitive financial details, including credit card numbers, debit card details, bank credentials, or billing addresses. All billing information is collected and managed securely by Google LLC.
+* **Purchase Verification & Entitlement:** The application interacts with Google Play services to query purchase tokens, product identifiers, and order status (`PURCHASED`). This data is processed solely to verify your entitlements, credit purchased coin packs, and allow you to restore your `no_ads` entitlement across devices using the same Google Play account.
 
-## 4. Your Rights & Controls
+For more details on how Google processes payment transactions, please review:
+* **Google Play Terms of Service:** [https://play.google.com/about/play-terms/](https://play.google.com/about/play-terms/)
+* **Google Privacy Policy:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
-* **Ad Consent & Opt-Out:** Where required by law (e.g., EEA/UK), you are presented with a UMP consent dialog on first launch. You can also reset or limit your Advertising ID at any time in your Android device settings (*Settings → Google → Ads*).
-* **Local Data Deletion:** Clearing app storage or uninstalling **Interactive Animations** immediately removes all locally stored preferences and state on your device. Saved PNG snapshots remain in your gallery until you delete them.
+<hr>
 
----
+## 4. Advertising, Consent & Ratings (Google AdMob, UMP & Play Review)
 
-## 5. Changes to This Privacy Policy
+The free version of **Interactive Animations** displays **interstitial** and optional **rewarded** advertisements powered by **Google AdMob**. If you purchase the "Remove Ads" (`no_ads`) option, all interstitial advertisements are permanently disabled, ad-serving SDK calls are halted, and rewarded hint unlocks are granted without viewing ads.
 
-We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated Effective Date.
+Where required by regional law (including the EEA, UK, and Switzerland), the application uses **Google's User Messaging Platform (UMP) SDK** to obtain and manage your advertising consent preferences before requesting ads. The application may also invoke the native **Google Play In-App Review API** (`com.google.android.play:review`) to let Google Play optionally display an in-app rating prompt without transmitting personal data to CelestialApps.
 
-## 6. Contact Us
+Third-party service providers process data in accordance with their respective privacy policies:
 
-If you have any questions about this Privacy Policy, please contact us at [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com).
+* **Google Play Services:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
+* **Google AdMob:** [https://support.google.com/admob/answer/6128543?hl=en](https://support.google.com/admob/answer/6128543?hl=en)
+* **How Google Uses Information From Apps:** [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
+* **Google Advertising Policies:** [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+
+<hr>
+
+## 5. How to Control Ads and Opt-Out
+
+You have full control over advertising preferences and identifiers on your Android device:
+
+1. **In-App Ad Removal:** You can make a one-time in-app purchase ("Remove Ads" / `no_ads`) directly within the application to permanently disable interstitial advertisements.
+2. **Consent Preferences (UMP):** Where applicable (EEA/UK/Switzerland), you can manage consent preferences through Google's UMP consent prompt on initial launch.
+3. **Resetting or Deleting Advertising ID:**
+   * Open your device **Settings**.
+   * Navigate to **Google → Ads** (or **Settings → Privacy → Ads** depending on your Android version).
+   * Tap **Reset advertising ID** or **Delete advertising ID**.
+   * You can also toggle **Opt out of Ads Personalization** where available.
+
+Uninstalling the application immediately ceases all future data processing and removes local app preferences on your device. (Saved PNG snapshots in your device gallery remain under your control until you delete them.)
+
+<hr>
+
+## 6. Security & Data Retention
+
+* **Data Encryption in Transit:** All network requests initiated by integrated Google SDKs (AdMob, UMP, Google Play Billing, and Google Play In-App Review) are encrypted using standard Transport Layer Security (TLS/HTTPS).
+* **Data Retention:** The Service Provider does not host user databases or personal profiles. Third-party providers (Google) retain transaction and advertising data in accordance with their established data retention schedules and statutory obligations.
+
+<hr>
+
+## 7. Children's Privacy (COPPA & GDPR-K)
+
+**Interactive Animations** is designed for general audiences aged 13 and older. The Application is not intended for or directed at children under the age of 13.
+
+We do not knowingly collect or solicit personal information from children under 13. If you believe that a child under 13 has provided personal data through integrated third-party services, please contact us at [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com), and we will take immediate steps to address the request.
+
+<hr>
+
+## 8. Your Privacy Rights (GDPR / CCPA)
+
+Under applicable international data protection regulations (including the European General Data Protection Regulation and the California Consumer Privacy Act), you hold rights regarding your personal data:
+
+* **Right to Know / Access:** Inquire about data processed regarding your device.
+* **Right to Deletion / Erasure:** Request deletion of any identifiable information.
+* **Right to Opt-Out:** Restrict the sharing of data for personalized advertising.
+* **Non-Discrimination:** Exercising your privacy rights will not result in any penalty or denial of application functionality.
+
+To exercise any of these rights, contact our Data Controller at [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com).
+
+<hr>
+
+## 9. Changes to This Policy
+
+We may update this Privacy Policy periodically to reflect changes in application features, monetization models, or legal requirements. The latest version will always be published on our official website with an updated effective date.
+
+<hr>
+
+## 10. Contact Information
+
+For any questions, requests, or concerns regarding this policy, please reach out directly:
+
+* **Developer:** CelestialApps
+* **Email:** [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com)
+* **Official Website:** [https://celestialapps.github.io](https://celestialapps.github.io)
