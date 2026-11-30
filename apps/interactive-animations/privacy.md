@@ -1,4 +1,4 @@
-# Privacy Policy
+[# Privacy Policy
 
 **Effective Date:** November 30, 2026
 
@@ -142,3 +142,4 @@ For any questions, requests, or concerns regarding this policy, please reach out
 * **Developer:** CelestialApps
 * **Email:** [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com)
 * **Official Website:** [https://celestialapps.github.io](https://celestialapps.github.io)
+](https://api.celestialapps.org/interactive-animations/v1/feedback)
