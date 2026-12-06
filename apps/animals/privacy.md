@@ -73,8 +73,7 @@ For more details on how Google processes payment transactions, please review:
 You have full control over advertising consent, preferences, and identifiers on your Android device:
 
 1. **In-App Ad Removal:** You can make a one-time in-app purchase ("Remove Ads") directly within the application to permanently disable all banner and interstitial advertisements.
-2. **In-App Privacy Consent Settings (EEA / UK / Switzerland):** Where required by regional law, you can review or withdraw your advertising consent choices at any time by opening the **Help (`?`)** dialog on the home screen and selecting **Privacy settings**.
-3. **Resetting or Deleting Advertising ID:**
+2. **Resetting or Deleting Advertising ID:**
    * Open your device **Settings**.
    * Navigate to **Google → Ads** (or **Settings → Privacy → Ads** depending on your Android version).
    * Tap **Reset advertising ID** or **Delete advertising ID**.
@@ -112,7 +111,7 @@ Under international data protection regulations, including the European General 
 
 * **Right to Access / Know:** You have the right to know what personal data is processed regarding your device.
 * **Right to Erasure / Deletion:** You can delete all locally stored data at any time by uninstalling the application or clearing app data in Android settings, or contact us regarding third-party inquiries.
-* **Right to Opt-Out / Withdraw Consent:** Restrict personalized advertising via your Android settings or the in-app **Privacy settings** dialog.
+* **Right to Opt-Out / Withdraw Consent:** Restrict personalized advertising via your Android settings or by opting out via the Google Consent dialog / in-app ad removal.
 * **Non-Discrimination:** Exercising your privacy rights will not result in any penalty or denial of core application functionality.
 
 To exercise any of these rights, contact our Data Controller at [celestialappstutanota@gmail.com](mailto:celestialappstutanota@gmail.com).
