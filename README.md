@@ -53,8 +53,8 @@ Welcome to the official developer portal and repository of **CelestialApps**. We
 
 ### 🐉 Dragon Towers
 * **Package:** `com.celestialapps.dragontowers`
-* **Category:** Strategy / Tower Defense
-* **Overview:** Elemental fantasy defense game where tactical tower placements and magical synergies protect the realm against surging monster hordes.
+* **Category:** Arcade Action
+* **Overview:** Fast-paced 2D dragon flight arcade game with 10 campaign realms, endless mode, coins, shields, and unlockable mythic skins.
 * 📲 [View on Google Play](https://play.google.com/store/apps/details?id=com.celestialapps.dragontowers) | 📄 [Privacy Policy](games/dragon-towers/privacy.md)
 
 ### 🐕 Dog Runner

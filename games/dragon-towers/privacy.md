@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** November 4, 2026
+**Effective Date:** December 7, 2026
 
 This privacy policy applies to the mobile game **Dragon Towers** (Package Name: `com.celestialapps.dragontowers`), developed and published by **CelestialApps** ("we", "us", or "Service Provider").
 
@@ -19,25 +19,25 @@ CelestialApps acts as the Data Controller responsible for the processing of your
 ## 2. Information Collection and Storage
 
 ### A. Local Game Data (On-Device Storage)
-**Dragon Towers** stores all player progression data locally on your device using standard HTML5 LocalStorage and native storage. This includes:
-* Unlocked elemental defense towers, abilities, and upgrades
-* High scores, wave milestones, and game settings (sound preferences, selected language)
-* Earned in-game currency and rewards
+**Dragon Towers** stores player progression data locally on your device using standard HTML5 LocalStorage. This includes:
+* Unlocked and equipped dragon and mythic skins
+* Campaign level completion, star ratings, and unlocked realms
+* Endless mode best high score and collected in-game coins
 
-We do **not** transmit, store, or maintain this gameplay data on our own remote servers. There is no user registration or login required to play the game.
+We do **not** transmit, store, or maintain this gameplay progression data on our own remote servers. There is no user registration or account login required to play the game.
 
 ### B. Automatically Collected Data & Third-Party SDKs
-To provide free gameplay, the Application integrates third-party software development kits (SDKs) provided by Google. These services may automatically collect certain device and usage information, including:
-* Android Advertising ID (AAID / Google Advertising ID)
-* IP address (used for approximate coarse location like country or city for regional ad delivery)
-* Device model, operating system version, and unique device identifiers
-* Performance, diagnostic, and crash metrics
+To offer optional rewarded advertisements, the Application integrates the **Google Mobile Ads (AdMob) SDK** (`com.google.android.gms:play-services-ads`). These third-party services may automatically collect and share certain device and usage information, including:
+* **Device or other IDs:** Android Advertising ID (`AAID` / `AD_ID`) and App Set ID
+* **Approximate Location:** Derived from the device IP address (such as country or city) for ad delivery and fraud prevention
+* **App Activity:** App interactions related to ad impressions, taps, and rewarded video views
+* **App Info and Performance:** Crash logs and performance diagnostics
 
 ---
 
 ## 3. Third-Party Services & Ad Networks
 
-The game uses **Google AdMob** to display contextual and rewarded video advertisements (for optional in-game rewards like tower revives or bonus gold).
+The game uses **Google AdMob** to display optional **Rewarded Video Advertisements** (allowing players to watch an advertisement for one extra revive attempt per run).
 
 These third-party providers process data in accordance with their respective privacy policies:
 
@@ -56,14 +56,14 @@ You have full control over the Advertising ID on your Android device:
 3. Tap **Reset advertising ID** or **Delete advertising ID**.
 4. You can also toggle **Opt out of Ads Personalization**.
 
-Uninstalling the Application immediately ceases all future data processing on your device.
+Uninstalling the Application immediately removes all local game storage and stops all future data collection from your device.
 
 ---
 
 ## 5. Security & Data Retention
 
-* **Data Encryption in Transit:** All network requests initiated by integrated Google SDKs are encrypted using standard Transport Layer Security (TLS/HTTPS).
-* **Data Retention:** The Service Provider does not host user databases. Third-party ad networks retain data in accordance with their established data retention schedules and legal obligations.
+* **Data Encryption in Transit:** All network requests initiated by integrated Google Mobile Ads SDK services are encrypted using standard Transport Layer Security (TLS/HTTPS).
+* **Data Retention:** The Service Provider does not operate user servers or retain personal databases. Third-party ad networks retain collected telemetry in accordance with their established retention policies and legal obligations.
 
 ---
 
