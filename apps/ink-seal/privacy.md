@@ -69,8 +69,7 @@ For more details on how Google processes payment transactions, please review:
 You have full control over advertising consent, preferences, and identifiers on your Android device:
 
 1. **In-App Ad Removal:** You can make a one-time in-app purchase ("Remove Ads") directly within the application to permanently disable all advertisements.
-2. **In-App Ad Privacy Settings (EEA / UK / Switzerland):** Where required by regional law, you can review or withdraw your advertising consent choices at any time by opening the **Settings** dialog inside the app and selecting the ad privacy option.
-3. **Resetting or Deleting Advertising ID:**
+2. **Resetting or Deleting Advertising ID:**
    * Open your device **Settings**.
    * Navigate to **Google → Ads** (or **Settings → Privacy → Ads** depending on your Android version).
    * Tap **Reset advertising ID** or **Delete advertising ID**.
